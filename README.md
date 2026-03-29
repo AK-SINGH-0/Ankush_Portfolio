@@ -7,7 +7,7 @@
 
 > A highly reactive, modern software engineering portfolio featuring advanced glassmorphism, 3D tilt mechanics, and an interactive particle network background.
 
-### 🔗 Live Project: [Insert Your Netlify Link Here]
+### 🔗 Live Project:(https://ankushkumar-portfolio.netlify.app)
 
 ## ✨ Key Features
 - **Three.js Particle Network:** A custom-rendered, interactive 3D background that responds to mouse movements and theme changes.
