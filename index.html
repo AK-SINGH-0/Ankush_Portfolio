@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Ankush Kumar | Full Stack, AI/ML & UI/UX</title>
+    <meta name="description" content="Portfolio of Ankush Kumar - Full Stack Developer, AI/ML Enthusiast, and CyberSec Researcher.">
+    <meta property="og:title" content="Ankush Kumar | Software Engineer">
+    <meta property="og:description" content="Explore my projects in Web Dev, App Dev, AI/ML, and Cybersecurity.">
+    <meta property="og:type" content="website">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+</head>
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <header>
+        <nav>
+            <div class="logo">AK<span class="accent-blue">.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#lab">In The Lab</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="theme-switch" id="theme-btn" title="Toggle Light/Dark Mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <div class="menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content hidden">
+                <p class="greeting">Hello, I'm</p>
+                <h1>Ankush <span class="accent-blue">Kumar</span></h1>
+                <h2 class="typing-container">I am a <span id="typing-text" class="accent-purple"></span><span class="cursor">|</span></h2>
+                <p class="hero-desc">Architecting intelligent solutions from front-end pixels to complex AI/ML logic. I specialize in rapid prototyping, secure system design, and building highly engaging, data-driven digital experiences.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">Explore My Work</a>
+                    <a href="Ankush_Resume.pdf.pdf" target="_blank" class="btn secondary-btn"><i class="fas fa-download"></i> Download Resume</a>
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/ankush-kumar-singh-a685783a8" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/AK-SINGH-0" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:Ankushkumar.123213@marwadiuniversity.ac.in" title="Email Me"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-image-container hidden">
+                <div class="profile-glow">
+                    <img src="profile.jpeg" alt="Ankush Kumar Profile Picture" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <h2 class="section-title hidden">About <span class="accent-green">Me</span></h2>
+            <div class="about-content hidden">
+                <div class="about-text glass-card">
+                    <p>I am an ambitious 3rd-year Computer Engineering student at Marwadi University with a profound passion for pushing the boundaries of technology. My expertise spans mobile development (Kotlin, Flutter), modern web architectures (React.js), intuitive UI/UX design, and advanced Data Analytics and AI/ML applications.</p>
+                    <br>
+                    <p>I thrive on modern development workflows—leveraging AI-assisted engineering to rapidly prototype and fluidly translate complex logic into scalable, production-ready software. From engineering emergency response systems with automated fall detection to designing gamified UIs and diving into cybersecurity research, my ultimate goal is to build high-impact, real-world solutions.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience">
+            <h2 class="section-title hidden">Research & <span class="accent-blue">Experience</span></h2>
+            <div class="timeline">
+                
+                <div class="timeline-item hidden">
+                    <div class="timeline-dot accent-blue-bg"></div>
+                    <div class="timeline-content glass-card">
+                        <i class="fas fa-network-wired skill-icon accent-blue"></i>
+                        <h3>IoT Cybersecurity Research</h3>
+                        <p>Actively researching an <strong>Intrusion Detection System (IDS) utilizing Federated Learning</strong> for IoT networks. Focusing on decentralized, privacy-preserving threat detection models to mitigate cyber attacks without compromising raw endpoint data.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item hidden">
+                    <div class="timeline-dot accent-purple-bg"></div>
+                    <div class="timeline-content glass-card">
+                        <i class="fas fa-user-astronaut skill-icon accent-purple"></i>
+                        <h3>NASA Citizen Scientist</h3>
+                        <p>Active volunteer contributor to <strong>NASA's Citizen Science projects via Zooniverse</strong>. Assisting in real-world astronomical data classification, image analysis, and contributing directly to ongoing global scientific research initiatives.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item hidden">
+                    <div class="timeline-dot accent-green-bg"></div>
+                    <div class="timeline-content glass-card">
+                        <i class="fas fa-shield-alt skill-icon accent-green"></i>
+                        <h3>Cisco Cybersecurity Intern</h3>
+                        <p>Virtual Internship Program. Gained hands-on experience in enterprise-level networking concepts, configuring routing/switching protocols, and foundational cybersecurity threat mitigation.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item hidden">
+                    <div class="timeline-dot accent-blue-bg"></div>
+                    <div class="timeline-content glass-card">
+                        <i class="fas fa-trophy skill-icon accent-blue"></i>
+                        <h3>University Events Award</h3>
+                        <p>Secured <strong>2nd Rank</strong> in the "Bhartiya Knowledge System" event at the University Fest. Recognized for critical thinking, technical integration, and presentation skills.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2 class="section-title hidden">Featured <span class="accent-purple">Projects</span></h2>
+            <div class="project-grid">
+                
+                <div class="project-card glass-card hidden">
+                    <div class="project-header">
+                        <h3>ResQBeacon</h3>
+                        <a href="https://github.com/AK-SINGH-0" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>Engineered a low-latency emergency Android app. Features include SOS alerts, offline SMS, real-time location sharing, automated crash/fall detection, geo-fencing, and fake call generation.</p>
+                    <div class="tech-stack"><span>Kotlin</span><span>Firebase</span><span>Android Studio</span></div>
+                </div>
+
+                <div class="project-card glass-card hidden">
+                    <div class="project-header">
+                        <h3>Gamified Habit Tracker</h3>
+                        <a href="https://github.com/AK-SINGH-0" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>Developed a high-retention habit-tracking app featuring a vibrant, neon-particle UI. Engineered to deliver interactive gamification and dynamic user engagement loops.</p>
+                    <div class="tech-stack"><span>Flutter</span><span>Dart</span><span>UI/UX Design</span></div>
+                </div>
+
+                <div class="project-card glass-card hidden">
+                    <div class="project-header">
+                        <h3>PATH AI System</h3>
+                        <a href="https://github.com/AK-SINGH-0" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>Built a dynamic, questionnaire-driven system utilizing decision-making algorithms to analyze user inputs and suggest optimal career paths and educational institutions.</p>
+                    <div class="tech-stack"><span>Data Analysis</span><span>Algorithms</span><span>Python</span></div>
+                </div>
+
+                <div class="project-card glass-card hidden">
+                    <div class="project-header">
+                        <h3>University Grievance Portal</h3>
+                        <a href="https://github.com/AK-SINGH-0" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>Built a centralized, UGC-compliant grievance redressal platform for students. Streamlines complaint routing to respective administrative authorities with a real-time tracking dashboard.</p>
+                    <div class="tech-stack"><span>Full Stack</span><span>System Design</span></div>
+                </div>
+
+                <div class="project-card glass-card hidden">
+                    <div class="project-header">
+                        <h3>Hospital Management</h3>
+                        <a href="https://github.com/AK-SINGH-0" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>Developed a comprehensive system to streamline the management of patient data and hospital administrative records, drastically improving operational tracking efficiency.</p>
+                    <div class="tech-stack"><span>C#</span><span>JavaScript</span><span>HTML5/CSS3</span></div>
+                </div>
+
+                <div class="project-card glass-card hidden">
+                    <div class="project-header">
+                        <h3>E-Commerce Garments Store</h3>
+                        <a href="https://github.com/AK-SINGH-0" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>Developed a highly responsive, component-based frontend architecture for an online retail platform, focusing on seamless product listing and an intuitive user experience.</p>
+                    <div class="tech-stack"><span>React.js</span><span>Web Design</span></div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="lab" class="lab">
+            <h2 class="section-title hidden">In The <span class="accent-blue">Lab</span></h2>
+            <p class="section-subtitle hidden">A sneak peek at what I am currently architecting and prototyping.</p>
+            
+            <div class="project-grid">
+                
+                <div class="project-card glass-card wip-card hidden">
+                    <div class="project-header">
+                        <h3>Campus Security Platform <span class="badge badge-purple">Stealth</span></h3>
+                        <i class="fas fa-lock lock-icon"></i>
+                    </div>
+                    <p>Architecting a proprietary institutional security dashboard. Focuses include real-time geo-fencing algorithms, centralized emergency response routing, and offline-capable alert protocols.</p>
+                    <div class="tech-stack"><span>System Architecture</span><span>Geo-fencing</span><span>Real-time DB</span></div>
+                </div>
+
+                <div class="project-card glass-card wip-card hidden">
+                    <div class="project-header">
+                        <h3>AI Productivity Extension <span class="badge badge-blue">WIP</span></h3>
+                        <i class="fas fa-puzzle-piece lock-icon"></i>
+                    </div>
+                    <p>Developing an AI-powered browser extension leveraging Natural Language Processing to contextually filter non-academic video content, optimizing digital learning environments.</p>
+                    <div class="tech-stack"><span>Browser APIs</span><span>NLP</span><span>JavaScript</span></div>
+                </div>
+
+                <div class="project-card glass-card wip-card hidden">
+                    <div class="project-header">
+                        <h3>Interactive 2D Game <span class="badge badge-green">WIP</span></h3>
+                        <i class="fas fa-gamepad lock-icon"></i>
+                    </div>
+                    <p>Engineering a 2D interactive application to experiment with advanced state management, physics simulations, and custom rendering engine logic.</p>
+                    <div class="tech-stack"><span>Game Dev</span><span>Physics Logic</span><span>State Mgmt</span></div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <h2 class="section-title hidden">My <span class="accent-green">Arsenal</span></h2>
+            <div class="skills-grid hidden">
+                <div class="skill-card glass-card">
+                    <i class="fas fa-code skill-icon accent-blue"></i>
+                    <h3>Languages</h3>
+                    <p>Kotlin, Python, Java, JavaScript, C#, Dart, C</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fas fa-mobile-alt skill-icon accent-purple"></i>
+                    <h3>Web & Mobile</h3>
+                    <p>React.js, Android (XML/Kotlin), Flutter, HTML5, CSS3</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fas fa-brain skill-icon accent-green"></i>
+                    <h3>AI & Data Analytics</h3>
+                    <p>Machine Learning, Federated Learning, Python Scripts, Data Parsing</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fas fa-server skill-icon accent-blue"></i>
+                    <h3>Backend & Core</h3>
+                    <p>Firebase, .NET Fundamentals, Data Structures, System Design</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fas fa-tools skill-icon accent-purple"></i>
+                    <h3>Tools & Workflow</h3>
+                    <p>Android Studio, VS Code, Git, Tableau, Three.js, Rapid Prototyping</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fas fa-certificate skill-icon accent-green"></i>
+                    <h3>Certifications</h3>
+                    <p>Cisco (Networking & CyberSec), Infosys Springboard, Google (IT)</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2 class="section-title hidden">Get In <span class="accent-blue">Touch</span></h2>
+            <div class="contact-wrapper hidden">
+                <div class="contact-info glass-card">
+                    <h3>Let's Connect</h3>
+                    <p>I am currently open to software engineering internships, AI/ML research collaborations, and exciting projects.</p>
+                    <div class="info-items">
+                        <div class="info-item"><i class="fas fa-envelope accent-blue"></i><span>Ankushkumar.123213@marwadiuniversity.ac.in</span></div>
+                        <div class="info-item"><i class="fas fa-phone accent-purple"></i><span>+91 6201518451</span></div>
+                        <div class="info-item"><i class="fas fa-map-marker-alt accent-green"></i><span>Rajkot, Gujarat</span></div>
+                    </div>
+                </div>
+                
+                <form action="https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT" method="POST" class="contact-form glass-card">
+                    <div class="input-group"><input type="text" name="name" placeholder="Your Name" required></div>
+                    <div class="input-group"><input type="email" name="email" placeholder="Your Email" required></div>
+                    <div class="input-group"><textarea name="message" rows="5" placeholder="Your Message" required></textarea></div>
+                    <button type="submit" class="btn primary-btn submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <button id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+    <footer>
+        <p>&copy; 2026 Ankush Kumar. Built with precision and passion.</p>
+        
+        <div class="analytics-badge" style="margin-top: 15px;">
+            <p style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 5px;">Live Page Views</p>
+            <img src="https://api.visitorbadge.io/api/visitors?path=ankushkumar.portfolio&countColor=%2300f0ff&style=flat-square" alt="visitor badge"/>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
